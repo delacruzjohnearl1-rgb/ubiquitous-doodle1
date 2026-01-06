@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="app center">
+  <h3>ANALYZING...</h3>
+  <p>System is analyzing leaf color and texture</p>
+  <div class="bar"><div class="fill" id="fill"></div></div>
+</div>
+
+<script>
+let p=0;
+let t=setInterval(()=>{
+  p+=10;
+  fill.style.width=p+"%";
+  if(p>=100) location.href="result.html";
+},200);
+</script>
+</body>
+</html>
